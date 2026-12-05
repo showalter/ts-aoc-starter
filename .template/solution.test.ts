@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { part1 } from "./solution.js";
+import { part1, part2 } from "./solution.js";
 
 const SAMPLE_INPUT = `
 
