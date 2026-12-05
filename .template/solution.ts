@@ -1,7 +1,7 @@
-export function part1(_input: string) {
+export function part1(input: string) {
     return NaN;
 }
 
-export function part2(_input: string) {
+export function part2(input: string) {
     return NaN;
 }
